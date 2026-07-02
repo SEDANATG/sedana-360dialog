@@ -1,0 +1,14 @@
+{
+  "name": "sedana-360dialog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "360dialog WhatsApp Business API bridge for Sedana WordPress",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pino": "^9.3.2"
+  }
+}
